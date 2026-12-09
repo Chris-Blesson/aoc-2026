@@ -1,8 +1,4 @@
-import sys
 from pathlib import Path
-
-sys.path.append(str(Path(__file__).resolve().parent.parent / "problem 1"))
-from problem1 import calculate_min_letters, bucket_has_only_unique_letters
 
 input = ''.join(Path(__file__).with_name('input.txt').read_text().splitlines())
 print(input)
